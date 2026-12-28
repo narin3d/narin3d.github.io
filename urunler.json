@@ -1,0 +1,50 @@
+[
+ {
+  "ad": "fiyonklu vazo",
+  "aciklama": "ev dekoru ve narin modeller",
+  "fiyat": "500",
+  "resim": "img/urun1.jpg"
+ },
+ {
+  "ad": "kontrolcü tutucu",
+  "aciklama": "şık duran gamer modası",
+  "fiyat": "350",
+  "resim": "img/urun2.jpg"
+ },
+ {
+  "ad": "kasane tetto figür",
+  "aciklama": "tatlı hareketli anahtarlık figür",
+  "fiyat": "250",
+  "resim": "img/urun3.jpg"
+ },
+ {
+  "ad": "kaktüs vazo",
+  "aciklama": "İsim, tarih ya da bir fikirden doğan özel hediyeler.",
+  "fiyat": "400",
+  "resim": "img/urun4.jpg"
+ },
+ {
+  "ad": "kişiye özel telefon kılıfı",
+  "aciklama": "arkasına istenilen desen ve fotoğraf yapılır",
+  "fiyat": "600",
+  "resim": "img/urun5.jpg"
+ },
+ {
+  "ad": "kişiye özel plaka anahtarlık",
+  "aciklama": "özel plaka ad ve tasarım ve dükkan reklamı",
+  "fiyat": "200",
+  "resim": "img/urun6.jpg"
+ },
+ {
+  "ad": "kalemlik kedili",
+  "aciklama": "tatlı şirin kalemlik",
+  "fiyat": "300",
+  "resim": "img/urun7.jpg"
+ },
+ {
+  "ad": "ada özel anahtarlık",
+  "aciklama": "istenilen renk ve ada göre",
+  "fiyat": "150",
+  "resim": "img/urun8.jpg"
+ }
+]
