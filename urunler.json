@@ -46,5 +46,11 @@
   "aciklama": "istenilen renk ve ada göre",
   "fiyat": "150",
   "resim": "img/urun8.jpg"
+ },
+ {
+  "ad": "aras",
+  "aciklama": "",
+  "fiyat": "",
+  "resim": ""
  }
 ]
