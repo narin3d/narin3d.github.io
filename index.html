@@ -3,7 +3,7 @@
 <title>Narin 3D | 3D baskı atölyesi</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
 <style>body{margin:0}a{color:#141A21}a:hover{color:#C93A08}
-.kart{flex:1 1 240px;max-width:370px;min-width:0;display:flex;flex-direction:column;gap:10px}
+.kart{text-decoration:none;color:#141A21;cursor:pointer;flex:1 1 240px;max-width:370px;min-width:0;display:flex;flex-direction:column;gap:10px}
 .kart img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#E6EAED;border-radius:8px}
 .kart h3{margin:0;font:700 22px 'Space Grotesk',sans-serif}.kart p{margin:0;color:#566069;font-size:15px}
 @media(max-width:600px){h1{font-size:44px!important}}</style></head><body>
@@ -135,7 +135,7 @@
 <script>
 fetch('urunler.json?v='+Date.now()).then(r=>r.json()).then(a=>{
  const L=document.getElementById('liste');
- for(const u of a){const d=document.createElement('div');d.className='kart';
+ for(const u of a){const d=document.createElement('a');d.className='kart';d.href='https://wa.me/905441451570?text='+encodeURIComponent('Merhaba, "'+u.ad+'" ürünü hakkında bilgi almak istiyorum.');d.target='_blank';d.rel='noopener';
   if(u.resim){const i=new Image();i.src=u.resim;i.alt=u.ad;d.append(i)}
   for(const [tag,text] of [['h3',u.ad],['p',u.aciklama],['strong',u.fiyat?'Fiyat: '+u.fiyat+(/^\d+$/.test(u.fiyat)?' TL':''):'']]){const e=document.createElement(tag);e.textContent=text;d.append(e)}
   L.append(d)}
